@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Nexora Online
+Comment=Internet online/offline tray monitor
+Exec=/usr/local/bin/nexora-online
+Icon=network-transmit-receive
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=false
